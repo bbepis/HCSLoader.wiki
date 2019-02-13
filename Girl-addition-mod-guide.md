@@ -2,7 +2,7 @@ HCSLoader girl addition mod guide
 ===
 ## Foreword
 
-If you are creating a new girl, it is *strongly* advised that you enable the console in your `BepInEx/BepInEx.ini` configuration file (set `console=true`) so you can see any validation errors appear when you attempt to load your game with your mod.
+If you are creating a new girl, it is *strongly* advised that you enable the console in your `BepInEx/config.ini` configuration file (set `console=true`) so you can see any validation errors appear when you attempt to load your game with your mod.
 
 To verify the contents of your `addGirl.json` file, use this website ( https://www.jsonschemavalidator.net/ ) and use the schema that is located in [this repository](https://raw.githubusercontent.com/bbepis/HCSLoader/master/Schemas/AddGirlSchema.json).
 
