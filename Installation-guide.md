@@ -1,4 +1,4 @@
-1. Download a preview build of [BepInEx](https://github.com/BepInEx/BepInEx) 5.0 from [here](http://bepisbuilds.dyn.mk/builds/bepinex_be/BepInEx_Legacy_x86_f7bfd19_5.0.0.115.zip)
+1. Download a preview build of [BepInEx](https://github.com/BepInEx/BepInEx) 5.0 from [here](https://github.com/BepInEx/BepInEx/releases/download/v5.0-RC1/BepInEx.5.0.RC1.Legacy.x86.zip)
 
 2. Extract it into your HunieCam Studio installation directory, such that the new `BepInEx` folder appears right next to `HunieCamStudio.exe`.
 
